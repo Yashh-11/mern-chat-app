@@ -1,0 +1,133 @@
+/* ==================================================================
+   MERN Chat - design tokens + light / dark theme
+   Every colour used by the app is defined here as a CSS variable so
+   switching [data-theme] instantly re-skins the whole interface.
+   ================================================================== */
+
+:root,
+[data-theme='light'] {
+  --bg-body: #f4f6fb;
+  --bg-surface: #ffffff;
+  --bg-surface-2: #f8fafc;
+  --bg-elevated: #ffffff;
+  --bg-hover: #eef2ff;
+  --bg-active: #e0e7ff;
+  --bg-sidebar: #ffffff;
+  --bg-input: #f1f5f9;
+
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #94a3b8;
+  --text-inverse: #ffffff;
+
+  --border-color: #e2e8f0;
+  --border-strong: #cbd5e1;
+
+  --brand: #4f46e5;
+  --brand-hover: #4338ca;
+  --brand-soft: #eef2ff;
+  --brand-contrast: #ffffff;
+
+  --accent: #06b6d4;
+  --success: #10b981;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+  --info: #3b82f6;
+
+  --online: #22c55e;
+  --offline: #94a3b8;
+
+  --bubble-out: linear-gradient(135deg, #4f46e5, #6366f1);
+  --bubble-out-text: #ffffff;
+  --bubble-in: #ffffff;
+  --bubble-in-text: #0f172a;
+
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 12px 32px rgba(15, 23, 42, 0.12);
+  --shadow-brand: 0 8px 24px rgba(79, 70, 229, 0.28);
+
+  --scrollbar-thumb: #cbd5e1;
+  --scrollbar-track: transparent;
+}
+
+[data-theme='dark'] {
+  --bg-body: #0b1120;
+  --bg-surface: #111827;
+  --bg-surface-2: #0f172a;
+  --bg-elevated: #1e293b;
+  --bg-hover: #1e293b;
+  --bg-active: #312e81;
+  --bg-sidebar: #0f172a;
+  --bg-input: #1e293b;
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #64748b;
+  --text-inverse: #0f172a;
+
+  --border-color: #1e293b;
+  --border-strong: #334155;
+
+  --brand: #6366f1;
+  --brand-hover: #818cf8;
+  --brand-soft: #1e1b4b;
+  --brand-contrast: #ffffff;
+
+  --accent: #22d3ee;
+  --success: #34d399;
+  --warning: #fbbf24;
+  --danger: #f87171;
+  --info: #60a5fa;
+
+  --online: #4ade80;
+  --offline: #64748b;
+
+  --bubble-out: linear-gradient(135deg, #4f46e5, #7c3aed);
+  --bubble-out-text: #ffffff;
+  --bubble-in: #1e293b;
+  --bubble-in-text: #f1f5f9;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.55);
+  --shadow-brand: 0 8px 24px rgba(99, 102, 241, 0.35);
+
+  --scrollbar-thumb: #334155;
+  --scrollbar-track: transparent;
+}
+
+/* Smooth theme transition */
+body,
+.card,
+.navbar,
+.sidebar,
+.form-control,
+.form-select,
+.btn,
+.modal-content,
+.dropdown-menu,
+.list-group-item,
+.table {
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+/* Scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 8px;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--brand);
+}
